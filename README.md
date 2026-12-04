@@ -260,23 +260,24 @@ MLP
 
 ### 1\. Экран каталога наборов:
 
-<img width="844" height="1676" alt="image" src="https://github.com/user-attachments/assets/4a0589ed-b48a-4b11-a9bc-915720e0d9ee" />
+<img width="610" height="1219" alt="image" src="https://github.com/user-attachments/assets/a86a28e9-80cc-4d25-9efd-7c4bf1d3bf5b" />
+
 
 
 ### 2\. Экран карточки набора:
 
-<img width="844" height="1676" alt="image" src="https://github.com/user-attachments/assets/4ea39847-1a24-48c7-b062-57d5e944bea1" />
+<img width="610" height="1214" alt="image" src="https://github.com/user-attachments/assets/1ac7cd25-a6f8-41e5-be2f-3b406a1f10b2" />
 
 
 
 ### 3\. Экран кода получения:
 
-<img width="844" height="1676" alt="image" src="https://github.com/user-attachments/assets/010219d3-cbc6-4609-85ae-b967ef2bbd13" />
+<img width="611" height="1216" alt="image" src="https://github.com/user-attachments/assets/9c4e8690-9c24-45ac-9b9d-f708fce6c3ba" />
 
 
 ### 4\. Экран публикации набора (кабинет заведения):
 
-<img width="844" height="1676" alt="image" src="https://github.com/user-attachments/assets/73cb8e7b-10ff-433d-a4b4-ce0b11a6287d" />
+<img width="609" height="1213" alt="image" src="https://github.com/user-attachments/assets/ac3805e7-5d00-4d2f-9d08-cab49627aec5" />
 
 
 
